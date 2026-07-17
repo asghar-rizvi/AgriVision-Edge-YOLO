@@ -1,3 +1,4 @@
 runs/
 test/
 *.mp4
+node_modules/
